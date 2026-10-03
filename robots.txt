@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-0f929932b3.jinanshengbo.cn/sitemap.xml
